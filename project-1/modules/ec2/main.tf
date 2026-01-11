@@ -10,7 +10,7 @@ resource "aws_instance" "devops" {
     associate_public_ip_address = true
 }
 
-resource "aws-inastance" "dev" {
+resource "aws-instance" "dev" {
     ami = "ami-068c0051b15cdb816"
     instance_type = "t2.micro"
     key_name  = "N.verginia-key"
